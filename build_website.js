@@ -604,6 +604,13 @@ const CLUSTER_MAP = {
   "Broccoli Rice With Eggs": "Chinese",
   "Butter-Poached Carrots": "French/Continental",
   "Warm Rice Salad With Salmon and Arugula": "General",
+  // --- Dec 2 2026 batch ---
+  "Tini Younger's Mac and Cheese": "General",
+  "Sweet Potatoes With Tahini Butter": "General",
+  "Skillet Tortellini With Sausage and Kale": "Italian",
+  "Miso Mushroom and Leek Pasta": "Japanese",
+  "Lemon Spaghetti With Roasted Artichokes": "Italian",
+  "Lemony White Bean Soup With Turkey and Greens": "General",
 };
 
 // ── Helpers ────────────────────────────────────────────────────────────────

@@ -1015,6 +1015,16 @@
    "items": [
     "scallion"
    ]
+  },
+  "1 pound frozen halved artichoke hearts, thawed in a strainer (or 2 (14 oz) cans halved artichoke hearts in water, drained)": {
+   "items": [
+    "artichoke heart"
+   ]
+  },
+  "2 (15 oz) cans white beans, drained and rinsed": {
+   "items": [
+    "white bean"
+   ]
   }
  },
  "parents": {
@@ -1044,7 +1054,9 @@
   "passion fruit seed": "passion fruit pulp",
   "gochugaru": "chile flake",
   "halloumi": "cheese",
-  "bucatini": "pasta"
+  "bucatini": "pasta",
+  "low-moisture mozzarella": "mozzarella",
+  "baby kale": "kale"
  },
  "noParent": [
   "sweetened condensed milk",

@@ -2835,6 +2835,71 @@ module.exports = {
             "Stir in the apple cider vinegar. Taste and adjust the salt and pepper.",
             "Top each bowl with a dollop of sour cream or yogurt and plenty of fresh dill."
           ]
+        },
+        {
+          "title": "Lemony White Bean Soup With Turkey and Greens",
+          "added": "2026-12-02",
+          "servings": "Serves 4   |   Total: 45 min",
+          "source": "New York Times (Melissa Clark)",
+          "comments": [
+            "Make it thick and stewlike by smashing some of the beans to release their starch, or keep it brothy by leaving the beans whole and adding a little more liquid.",
+            "Any sturdy greens work: kale, collards, mustard greens or broccoli rabe (collards take the longest to soften). Use soft, tender herbs for the finish."
+          ],
+          "ingredientGroups": [
+            {
+              "label": "Soup base",
+              "ingredients": [
+                "3 tablespoons olive oil, plus more for drizzling",
+                "1 large onion, diced",
+                "1 large carrot, diced"
+              ]
+            },
+            {
+              "label": "Greens",
+              "ingredients": [
+                "1 bunch kale, collard greens, mustard greens or broccoli rabe"
+              ]
+            },
+            {
+              "label": "Spices",
+              "ingredients": [
+                "1 tablespoon tomato paste",
+                "3/4 teaspoon ground cumin, plus more to taste",
+                "1/8 teaspoon Aleppo pepper or red pepper flakes, plus more for serving"
+              ]
+            },
+            {
+              "label": "Turkey",
+              "ingredients": [
+                "1/2 pound ground turkey",
+                "3 garlic cloves, minced",
+                "1 tablespoon finely grated fresh ginger",
+                "1 teaspoon kosher salt, plus more to taste"
+              ]
+            },
+            {
+              "label": "Broth",
+              "ingredients": [
+                "1 quart chicken stock",
+                "2 (15 oz) cans white beans, drained and rinsed"
+              ]
+            },
+            {
+              "label": "Finish",
+              "ingredients": [
+                "1 cup chopped fresh herbs, such as parsley, mint, dill, basil, tarragon, chives or a combination",
+                "Fresh lemon juice, to taste"
+              ]
+            }
+          ],
+          "steps": [
+            "Heat a large pot over medium-high for a minute or so to warm it. Add the oil and heat until it thins out, about 30 seconds. Add the onion and carrot and sauté until very soft and brown at the edges, 7–10 minutes.",
+            "Meanwhile, rinse the greens and pull the leaves off the stems. Tear or chop into bite-size pieces and set aside.",
+            "When the onion is golden, add the tomato paste, cumin and Aleppo pepper and sauté until the paste darkens, about 1 minute. Add the turkey, garlic, ginger and salt and sauté, breaking up the meat with your spoon, until the turkey is browned in spots, 4–7 minutes.",
+            "Add the stock and beans and bring to a simmer. Simmer until thick and flavorful, 15–25 minutes, adding more salt if needed. For a thicker soup, smash some of the beans with the back of the spoon; leave them whole for a brothier one.",
+            "Add the greens and simmer until very soft, 5–10 minutes for most greens (up to 15 for tough collards). Add a little water if the broth gets too reduced.",
+            "Stir in the herbs and lemon juice, then taste and add more salt, cumin and lemon until the broth is lively and bright. Serve with a drizzle of olive oil and more Aleppo pepper, if desired."
+          ]
         }
       ]
     },
@@ -3268,6 +3333,7 @@ module.exports = {
           "recipes": [
             {
               "title": "Pea and Burrata Salad",
+              "made": true,
               "added": "2026-10-30",
               "servings": "Serves 2   |   Total: 30 min",
               "source": "Food Network / Ree Drummond",
@@ -13112,6 +13178,96 @@ module.exports = {
                     "Cover with foil (lightly grease the underside to prevent sticking). Bake 40 minutes.",
                     "Remove foil and bake uncovered about 20 minutes more, until lightly golden on top. Let cool 15–20 minutes before slicing."
                   ]
+                },
+                {
+                  "title": "Tini Younger's Mac and Cheese",
+                  "added": "2026-12-02",
+                  "servings": "Serves 8–10   |   Total: 1 hr",
+                  "source": "New York Times (Tini Younger, adapted by Julia Moskin)",
+                  "comments": [
+                    "Cavatappi is Tini Younger's favorite shape, but any sturdy, stubby hollow pasta (such as elbows) works.",
+                    "Grate the cheese yourself. Pregrated cheese has anti-clumping agents that keep it from melting smoothly and make the sauce grainy.",
+                    "Make ahead: assemble through the final cheese layer, cover tightly and refrigerate up to 1 day (or freeze up to 3 months and thaw overnight in the refrigerator). Take it out 30 minutes before baking, then bake as directed.",
+                    "Leftovers keep up to 4 days. To reheat, add a splash of milk, cover with foil and warm in a 350°F oven; top with a little grated cheese and broil until golden, 1–2 minutes."
+                  ],
+                  "ingredientGroups": [
+                    {
+                      "label": "Baking dish",
+                      "ingredients": [
+                        "Butter, for greasing the dish"
+                      ]
+                    },
+                    {
+                      "label": "Pasta",
+                      "ingredients": [
+                        "Kosher salt",
+                        "1 pound cavatappi (or another hollow pasta such as elbows)"
+                      ]
+                    },
+                    {
+                      "label": "Cheese blend",
+                      "ingredients": [
+                        "16 oz low-moisture mozzarella, grated (about 4 cups)",
+                        "16 oz Colby Jack cheese, grated (about 4 cups)",
+                        "8 oz Cheddar, grated (about 2 cups)"
+                      ]
+                    },
+                    {
+                      "label": "Spiced butter",
+                      "ingredients": [
+                        "3 tablespoons unsalted butter",
+                        "1 teaspoon smoked paprika",
+                        "3/4 teaspoon kosher salt",
+                        "1/2 teaspoon garlic powder",
+                        "1/2 teaspoon freshly ground black pepper"
+                      ]
+                    },
+                    {
+                      "label": "Sauce base",
+                      "ingredients": [
+                        "3 tablespoons all-purpose flour",
+                        "1 (12 oz) can evaporated milk",
+                        "2 cups heavy cream",
+                        "1 tablespoon Dijon mustard"
+                      ]
+                    },
+                    {
+                      "label": "To serve",
+                      "ingredients": [
+                        "1 tablespoon chopped chives (optional)"
+                      ]
+                    }
+                  ],
+                  "steps": [
+                    "Heat oven to 350°F. Butter a 9×13-inch baking dish and set aside.",
+                    "Bring a large pot of generously salted water to a boil. Cook the pasta to al dente according to package directions (or 1 minute less); it keeps cooking in the oven. Drain and set aside.",
+                    "In a large bowl, combine the mozzarella, Colby Jack and Cheddar.",
+                    "In a large skillet over medium heat, melt the butter and add the smoked paprika, salt, garlic powder and pepper. Stir until fragrant, about 30 seconds.",
+                    {
+                      "lead": "Make the sauce:",
+                      "bullets": [
+                        "Add the flour and stir until it becomes a thick paste, 3–5 minutes.",
+                        "Slowly whisk in the evaporated milk, a little at a time, and whisk until thickened, about 5 minutes.",
+                        "Add the cream and mustard and whisk until combined."
+                      ]
+                    },
+                    {
+                      "lead": "Melt in the cheese:",
+                      "bullets": [
+                        "Reduce heat to low. Whisk in 2 1/2 cups of the cheese, letting it melt, then another 2 1/2 cups (about 5 cups stay in the bowl). Be patient: if the heat is too high the sauce will break and turn grainy.",
+                        "Whisk until creamy and smooth, then stir in the pasta until it is completely coated."
+                      ]
+                    },
+                    "In the prepared dish, layer cheesy pasta, then grated cheese, repeating until everything is used and ending with cheese on top.",
+                    {
+                      "lead": "Bake and broil:",
+                      "bullets": [
+                        "Bake until the cheese is melted and bubbly, 25–30 minutes, then remove from the oven.",
+                        "Move a rack 6 inches from the broiler (lower if your dish needs it) and heat the broiler to high. Broil until golden on top, about 2 minutes, watching closely.",
+                        "Sprinkle with chives, if using."
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -13797,6 +13953,7 @@ module.exports = {
               "recipes": [
                 {
                   "title": "Garlic Butter Pasta with Crispy Prosciutto",
+                  "made": true,
                   "added": "2026-10-30",
                   "servings": "Serves 4–8   |   Total: 20 min",
                   "source": "State of Dinner (Erin Gierhart)",
@@ -14711,6 +14868,107 @@ module.exports = {
                     "Add the pasta to the boiling water and reduce the heat to medium. Cook until a couple of minutes short of al dente, about 5 minutes. Do not drain. Using tongs, transfer the pasta directly from the pot to the spinach and cream sauce. Add 2 cups pasta cooking water and the Parmesan and cook over medium-high, stirring vigorously with the tongs, until the sauce is thickened and the noodles are al dente, about 2 minutes. Add a splash of pasta water to loosen the sauce, if needed.",
                     "Transfer to bowls and top with the reserved chickpeas, more rosemary, and black pepper. Serve immediately, with lemon wedges for squeezing."
                   ]
+                },
+                {
+                  "title": "Skillet Tortellini With Sausage and Kale",
+                  "added": "2026-12-02",
+                  "servings": "Serves 4–6   |   Total: 20 min",
+                  "source": "New York Times (Ali Slagle)",
+                  "comments": [
+                    "No chopping and no big pot of water: the tortellini simmer right in the broth, which thickens into the sauce.",
+                    "Use sweet or hot Italian sausage. Baby kale needs no stemming."
+                  ],
+                  "ingredientGroups": [
+                    {
+                      "label": "Sausage",
+                      "ingredients": [
+                        "1 pound sweet Italian or hot Italian sausage, casings removed"
+                      ]
+                    },
+                    {
+                      "label": "Aromatics",
+                      "ingredients": [
+                        "3 garlic cloves",
+                        "1 lemon"
+                      ]
+                    },
+                    {
+                      "label": "Tortellini",
+                      "ingredients": [
+                        "16 to 20 oz fresh or frozen (not thawed) cheese tortellini",
+                        "1 (15 oz) can chicken broth (1 1/2 cups)",
+                        "Black pepper"
+                      ]
+                    },
+                    {
+                      "label": "Finish",
+                      "ingredients": [
+                        "1 (5 oz) package baby kale",
+                        "1/2 cup finely grated Parmesan (about 1 3/4 oz), plus more for serving"
+                      ]
+                    }
+                  ],
+                  "steps": [
+                    "In a large skillet or Dutch oven, press the sausage into a thin, even layer. Set over medium-high and cook without touching until browned underneath, 5–7 minutes.",
+                    "Meanwhile, finely grate the garlic and the lemon zest over the sausage (save the lemon for juicing). When the sausage is browned, break it into small pieces and stir until cooked through, 2–3 minutes.",
+                    "Add the tortellini, broth and several grinds of black pepper. Simmer, stirring occasionally, until the tortellini are tender, 3–5 minutes. Add a splash of water if the skillet looks dry before the pasta is done.",
+                    "Turn off the heat. Add the kale in batches, stirring gently until wilted. Squeeze in the lemon juice, add the Parmesan and stir until the pasta is glossy. Serve with more Parmesan."
+                  ]
+                },
+                {
+                  "title": "Miso Mushroom and Leek Pasta",
+                  "added": "2026-12-02",
+                  "servings": "Serves 4   |   Total: 40 min",
+                  "source": "New York Times (Yasmin Fahr)",
+                  "comments": [
+                    "Miso and sherry vinegar amplify the mushrooms' savory notes; whisked with starchy pasta water and Parmesan, the miso makes a quick sauce.",
+                    "A farro, spelt or whole-wheat pasta complements the earthy flavors."
+                  ],
+                  "ingredientGroups": [
+                    {
+                      "label": "Pasta",
+                      "ingredients": [
+                        "Salt",
+                        "1 pound short pasta, such as ziti or cavatappi"
+                      ]
+                    },
+                    {
+                      "label": "Leeks",
+                      "ingredients": [
+                        "2 tablespoons olive oil, plus more as needed",
+                        "2 medium leeks, white and light green parts thinly sliced (about 2 cups)"
+                      ]
+                    },
+                    {
+                      "label": "Mushrooms",
+                      "ingredients": [
+                        "1 1/2 pounds mushrooms (such as cremini, shiitake and/or oyster), stemmed and sliced"
+                      ]
+                    },
+                    {
+                      "label": "Miso sauce",
+                      "ingredients": [
+                        "2 tablespoons white miso",
+                        "3/4 cup grated Parmesan, plus more for garnish",
+                        "1 tablespoon sherry or red wine vinegar, plus more to taste"
+                      ]
+                    },
+                    {
+                      "label": "To serve",
+                      "ingredients": [
+                        "1 tablespoon chopped parsley leaves and tender stems",
+                        "Olive oil, for drizzling"
+                      ]
+                    }
+                  ],
+                  "steps": [
+                    "Bring a large pot of salted water to a boil.",
+                    "Meanwhile, heat 2 tablespoons oil in a Dutch oven or deep 12-inch skillet over medium-high until shimmering. Add the leeks, season with salt and cook, stirring often, until softened, about 5 minutes. Add a drizzle of oil if they look dry.",
+                    "Add the mushrooms, season lightly with salt and cook, stirring every 2 minutes, until browned, about 10 minutes. If they are done before the pasta, turn the heat to low.",
+                    "Cook the pasta until al dente. Halfway through, scoop out 1 cup of the cooking water and let it cool slightly on the counter. Drain the pasta (drizzle with oil if it is done before the mushrooms).",
+                    "Stir the miso into the saved pasta water until mostly dissolved. Add it to the pot over medium-high with the pasta, Parmesan and vinegar, stirring vigorously until a cheesy sauce coats the noodles, 1–2 minutes. Remove from the heat and add more vinegar to taste.",
+                    "Garnish with the parsley and more Parmesan, and finish with a drizzle of oil."
+                  ]
                 }
               ]
             },
@@ -15100,6 +15358,66 @@ module.exports = {
                     "Add the drained pasta and a small splash of pasta water and mix to combine.",
                     "Tear the olives into big pieces and add to the skillet with the olive brine, half of the toasted seeds, and the juice of 1 lemon. Mix and season to taste with salt and more pepper flakes.",
                     "Divide between dishes and top each serving with a big dollop of ricotta, the remaining seeds, a drizzle of olive oil, and another squeeze of lemon."
+                  ]
+                },
+                {
+                  "title": "Lemon Spaghetti With Roasted Artichokes",
+                  "added": "2026-12-02",
+                  "servings": "Serves 6   |   Total: 40 min",
+                  "source": "New York Times (Naz Deravian)",
+                  "comments": [
+                    "Canned or frozen artichoke hearts roast beautifully in a hot oven and are far less work than fresh.",
+                    "The starchy pasta water is what emulsifies the sauce; add it a tablespoon at a time."
+                  ],
+                  "ingredientGroups": [
+                    {
+                      "label": "Roasted artichokes",
+                      "ingredients": [
+                        "1 pound frozen halved artichoke hearts, thawed in a strainer (or 2 (14 oz) cans halved artichoke hearts in water, drained)",
+                        "2 tablespoons extra-virgin olive oil",
+                        "1 teaspoon kosher salt",
+                        "Black pepper"
+                      ]
+                    },
+                    {
+                      "label": "Pasta",
+                      "ingredients": [
+                        "Kosher salt",
+                        "1 pound spaghetti"
+                      ]
+                    },
+                    {
+                      "label": "Parmesan-lemon paste",
+                      "ingredients": [
+                        "6 oz Parmesan, very finely grated",
+                        "1 teaspoon kosher salt",
+                        "1/2 teaspoon black pepper",
+                        "1 large lemon, zested (about 1/2 heaping teaspoon) and juiced (about 3 tablespoons)",
+                        "3 tablespoons extra-virgin olive oil"
+                      ]
+                    },
+                    {
+                      "label": "Finish",
+                      "ingredients": [
+                        "1 tablespoon unsalted butter",
+                        "1/4 cup torn basil leaves, plus more for garnish"
+                      ]
+                    }
+                  ],
+                  "steps": [
+                    "Heat oven to 425°F. Line a baking sheet with parchment paper.",
+                    "Pat the artichoke hearts dry with a paper towel. Mound them in the center of the baking sheet, add the oil, salt and some pepper, and toss gently. Spread in an even layer and roast 20 minutes; flip and roast 10 minutes more, until browned and a little crisp at the edges.",
+                    "Meanwhile, bring a large pot of well-salted water to a boil. Cook the spaghetti until al dente, about 10 minutes or according to package directions.",
+                    "While the pasta cooks, in a serving dish large enough to hold the spaghetti, toss together the Parmesan, salt, pepper and lemon zest. Stir in the lemon juice and olive oil; the mixture should look like a thick paste.",
+                    {
+                      "lead": "Sauce the pasta:",
+                      "bullets": [
+                        "Set the serving dish next to the pasta pot. Scoop out 1 cup of pasta water and stir 2 tablespoons of it into the Parmesan paste to loosen it.",
+                        "With tongs, lift the spaghetti (cooking water still clinging) into the dish in batches, quickly tossing and dragging it in a circular motion to coat.",
+                        "Add the butter, basil and 1 tablespoon pasta water and keep tossing until the sauce is silky, adding more water 1 tablespoon at a time if needed."
+                      ]
+                    },
+                    "Top with the roasted artichokes, a little more black pepper and torn basil, and serve."
                   ]
                 }
               ]
@@ -16885,6 +17203,54 @@ module.exports = {
                 "In a food processor, pulse the walnuts, pine nuts, garlic, salt, and pepper flakes until finely chopped. Slowly drizzle in the olive oil while processing until the sauce is thick and pesto-like, not smooth.",
                 "Toss the green beans with the walnut sauce.",
                 "Spread a layer of labneh or Greek yogurt on a plate, pile the beans on top, and finish with lemon zest."
+              ]
+            },
+            {
+              "title": "Sweet Potatoes With Tahini Butter",
+              "added": "2026-12-02",
+              "servings": "Serves 4–6   |   Total: 45 min",
+              "source": "New York Times (Carla Lalli Music, adapted by Samin Nosrat)",
+              "comments": [
+                "Steaming rather than roasting makes the sweet potatoes fluffy and absorbent, and the soy-spiked tahini butter melts right into them."
+              ],
+              "ingredientGroups": [
+                {
+                  "label": "Sweet potatoes",
+                  "ingredients": [
+                    "2 1/2 pounds sweet potatoes (any color; about 4 medium), washed"
+                  ]
+                },
+                {
+                  "label": "Tahini butter",
+                  "ingredients": [
+                    "6 tablespoons unsalted butter (3/4 stick), at room temperature",
+                    "1/4 cup tahini, well stirred",
+                    "2 to 3 tablespoons fresh lime juice",
+                    "2 tablespoons soy sauce",
+                    "1 teaspoon toasted sesame oil",
+                    "1 garlic clove, finely grated or pounded smooth with a pinch of salt",
+                    "Salt and freshly ground black pepper"
+                  ]
+                },
+                {
+                  "label": "Sesame seeds",
+                  "ingredients": [
+                    "2 tablespoons white sesame seeds"
+                  ]
+                },
+                {
+                  "label": "To serve",
+                  "ingredients": [
+                    "Flaky sea salt",
+                    "Lime wedges"
+                  ]
+                }
+              ],
+              "steps": [
+                "Bring a few inches of water to a boil in a medium pot fitted with a steamer basket or footed colander. Add the sweet potatoes, cover, reduce heat to medium and steam until completely tender all the way through, 35–40 minutes (check with a skewer or paring knife).",
+                "Meanwhile, in a small bowl, whisk the butter, tahini, lime juice, soy sauce, sesame oil and garlic until smooth. Keep stirring; it will come together. Taste and adjust with salt, pepper or more lime juice.",
+                "In a small pan over medium heat, toast the sesame seeds, swirling constantly (stir with a wooden spoon if they clump), until deep golden, about 4 minutes. Transfer to a small bowl.",
+                "Transfer the sweet potatoes to a platter. When just cool enough to handle, split them lengthwise and season with flaky salt. Spread generously with tahini butter, top with the sesame seeds and serve immediately with lime wedges."
               ]
             }
           ]
