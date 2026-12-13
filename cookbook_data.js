@@ -2838,6 +2838,7 @@ module.exports = {
         },
         {
           "title": "Lemony White Bean Soup With Turkey and Greens",
+          "made": true,
           "added": "2026-12-02",
           "servings": "Serves 4   |   Total: 45 min",
           "source": "New York Times (Melissa Clark)",
@@ -9066,6 +9067,72 @@ module.exports = {
                 "Heat oil in a large frying pan over medium flame. Add onion and sauté until translucent, about 3 minutes. Add ground beef and sauté until no longer pink.",
                 "Add garlic powder, onion powder, paprika, salt, pepper, soy sauce, and teriyaki sauce; mix well to incorporate. Add Marsala wine, tomato paste, water, peas and carrots; mix well and cook 3 minutes.",
                 "Transfer meat mixture to a 9\" round pan. Top with mashed sweet potatoes. Using a fork, make a design on the surface. Lightly brush the top with oil. Bake uncovered at 400°F for 25 minutes."
+              ]
+            },
+            {
+              "title": "Thịt Bò Rang (Caramelized Ground Beef)",
+              "added": "2026-12-13",
+              "servings": "Serves 4   |   Total: 30 min",
+              "source": "NYT Cooking, by Susan Vu",
+              "comments": [
+                "Fish sauce brands differ a lot in saltiness. This was developed with Three Crabs, which is diluted and lightly sweetened; with a concentrated brand such as Red Boat, start with 1 tablespoon and add more to taste.",
+                "Dark soy sauce gives deeper color and molasses notes; regular soy sauce also works.",
+                "Equally good with ground pork or lamb. Ginger can replace the lemongrass.",
+                "Other ways to serve: stirred into hot congee, stuffed into a toasted bánh mì, or over a chilled bún bowl."
+              ],
+              "ingredientGroups": [
+                {
+                  "label": "Beef",
+                  "ingredients": [
+                    "1 pound 85/15 ground beef"
+                  ]
+                },
+                {
+                  "label": "Aromatics",
+                  "ingredients": [
+                    "2 medium shallots, finely diced",
+                    "1 packed tablespoon minced lemongrass (paler bottom portion of 1 large stalk)"
+                  ]
+                },
+                {
+                  "label": "Garlic and seasonings",
+                  "ingredients": [
+                    "6 large garlic cloves, minced",
+                    "1 to 2 bird's-eye chiles, thinly sliced",
+                    "1 tablespoon granulated sugar",
+                    "1/2 teaspoon freshly ground black pepper"
+                  ]
+                },
+                {
+                  "label": "Sauce",
+                  "ingredients": [
+                    "2 tablespoons fish sauce (preferably Three Crabs brand)",
+                    "1 tablespoon dark soy sauce"
+                  ]
+                },
+                {
+                  "label": "To serve",
+                  "ingredients": [
+                    "1/3 cup coarsely chopped cilantro leaves and tender stems",
+                    "3 cups steamed Jasmine or Basmati rice",
+                    "3 Persian cucumbers, cut into roughly 1/4-inch-thick ovals",
+                    "1 lime, cut into 4 wedges"
+                  ]
+                }
+              ],
+              "steps": [
+                {
+                  "lead": "Brown the beef:",
+                  "bullets": [
+                    "Heat a large cast-iron skillet over medium-high until very hot, 3 to 5 minutes. No oil is needed.",
+                    "Add the ground beef and flatten it with a sturdy wooden spoon, leaving a few empty spots in the skillet so the meat doesn't steam. Cook without stirring until the fat starts to render and the meat is lightly browned in spots, about 3 minutes.",
+                    "Break up the meat and cook, stirring occasionally, until cooked through, 2 to 3 minutes. (It will brown and caramelize more later.)"
+                  ]
+                },
+                "Add the shallots and lemongrass and cook, stirring frequently, until tender, 2 to 3 minutes.",
+                "Add the garlic, chiles, sugar and black pepper and cook, stirring constantly, until the garlic is tender, about 1 minute.",
+                "Stir in the fish sauce and dark soy sauce and cook, stirring occasionally, until the beef has absorbed the sauce and is caramelized in spots, 4 to 6 minutes.",
+                "Sprinkle with the cilantro and serve family-style with the rice, cucumbers and lime wedges for squeezing over the meat."
               ]
             }
           ]

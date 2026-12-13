@@ -217,6 +217,8 @@ const CLUSTER_MAP = {
   'Taco Soup':                                           'General',
   // Ground Beef — Korean-inspired
   'Korean Beef Bowl':                                    'Korean-inspired',
+  // Ground Beef — Vietnamese
+  'Thịt Bò Rang (Caramelized Ground Beef)':              'Vietnamese',
   // Noodles: Italian — Middle Eastern/Persian
   'Spiced Meatballs with Pappardelle':                   'Middle Eastern/Persian',
   // Noodles: Italian — Mediterranean/Greek
